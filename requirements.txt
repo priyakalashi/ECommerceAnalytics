@@ -1,1 +1,4 @@
 
+plotly.express
+streamlit
+pandas
